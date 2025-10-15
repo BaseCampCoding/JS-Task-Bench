@@ -1,0 +1,132 @@
+[
+    {
+        "name": "London",
+        "main": {
+            "temp": 15.0,
+            "feels_like": 14.5,
+            "humidity": 82
+        },
+        "weather": [
+            {
+                "description": "moderate rain"
+            }
+        ]
+    },
+    {
+        "name": "New York",
+        "main": {
+            "temp": 22.0,
+            "feels_like": 23.0,
+            "humidity": 60
+        },
+        "weather": [
+            {
+                "description": "clear sky"
+            }
+        ]
+    },
+    {
+        "name": "Tokyo",
+        "main": {
+            "temp": 25.0,
+            "feels_like": 26.0,
+            "humidity": 70
+        },
+        "weather": [
+            {
+                "description": "scattered clouds"
+            }
+        ]
+    },
+    {
+        "name": "Sydney",
+        "main": {
+            "temp": 18.0,
+            "feels_like": 17.5,
+            "humidity": 65
+        },
+        "weather": [
+            {
+                "description": "few clouds"
+            }
+        ]
+    },
+    {
+        "name": "Paris",
+        "main": {
+            "temp": 16.0,
+            "feels_like": 15.5,
+            "humidity": 75
+        },
+        "weather": [
+            {
+                "description": "light rain"
+            }
+        ]
+    },
+    {
+        "name": "Mumbai",
+        "main": {
+            "temp": 30.0,
+            "feels_like": 32.0,
+            "humidity": 85
+        },
+        "weather": [
+            {
+                "description": "haze"
+            }
+        ]
+    },
+    {
+        "name": "Cape Town",
+        "main": {
+            "temp": 20.0,
+            "feels_like": 19.0,
+            "humidity": 60
+        },
+        "weather": [
+            {
+                "description": "sunny"
+            }
+        ]
+    },
+    {
+        "name": "Toronto",
+        "main": {
+            "temp": 12.0,
+            "feels_like": 10.0,
+            "humidity": 90
+        },
+        "weather": [
+            {
+                "description": "overcast clouds"
+            }
+        ]
+    },
+    {
+        "name": "Rio de Janeiro",
+        "main": {
+            "temp": 28.0,
+            "feels_like": 30.0,
+            "humidity": 78
+        },
+        "weather": [
+            {
+                "description": "partly cloudy"
+            }
+        ]
+    },
+    {
+        "name": "Berlin",
+        "main": {
+            "temp": 14.0,
+            "feels_like": 13.5,
+            "humidity": 80
+        },
+        "weather": [
+            {
+                "description": "light rain"
+            }
+        ]
+    }
+]

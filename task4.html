@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Fetcher</title>
+    <script src="task4.js" defer></script>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; }
+        #weather { margin: 20px; font-size: 1.2em; }
+        #error-message { color: red; }
+        button { padding: 10px 20px; font-size: 1em; }
+        li{list-style: none;}
+    </style>
+</head>
+<body>
+    <h1>Task 4</h1>
+    <p>
+    Your task is to click on the get weather button after you type in a city and 
+    if the city is in the dataset located in the weather folder it should display 
+    the following:
+    <ul>
+        <li>The weather in (name) is (temp) with (description).</li>
+        <li>If city is not in dataset then you should display
+    - City not found.</li>
+        <li>   Example:
+    The weather in London is 15°C with moderate rain.</li>
+    </ul>
+    </p>
+    <h1>Weather Fetcher</h1>
+    <input type="text" id="city-input" placeholder="Enter city name">
+    <button id="fetch-weather">Get Weather</button>
+    <div id="weather"></div>
+    <div id="error-message"></div>
+</body>
+</html>
